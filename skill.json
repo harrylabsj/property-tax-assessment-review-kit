@@ -1,0 +1,47 @@
+{
+  "slug": "property-tax-assessment-review-kit",
+  "name": "Property Tax Assessment Review Kit",
+  "version": "1.0.0",
+  "type": "prompt-flow",
+  "description": "Organize a property tax assessment notice, deadline, evidence checklist, assessor questions, and appeal packet outline before the review window closes.",
+  "author": "OpenClaw",
+  "license": "MIT-0",
+  "language": "en",
+  "category": "Urgent Admin and Dispute Prep",
+  "target_user": "Homeowners, landlords, and family members helping with property paperwork who need to organize evidence before a property tax assessment review or appeal deadline.",
+  "tags": [
+    "property-tax",
+    "assessment-review",
+    "homeowner-admin",
+    "dispute-prep",
+    "deadline-tracker",
+    "evidence-checklist",
+    "assessor-office"
+  ],
+  "trigger_keywords": [
+    "property tax assessment",
+    "property tax appeal",
+    "assessment notice too high",
+    "appeal property tax",
+    "reassessment notice",
+    "assessor office questions",
+    "comparable sales evidence",
+    "property assessment review",
+    "property tax evidence checklist"
+  ],
+  "use_cases": [
+    "Summarize a property tax assessment or reassessment notice",
+    "Track assessment appeal deadlines and follow-up tasks",
+    "Organize comparable sales, condition photos, record errors, exemptions, and other evidence",
+    "Prepare neutral questions for the assessor or tax office",
+    "Draft a factual appeal narrative outline without legal or tax advice"
+  ],
+  "requires": {},
+  "requires_api": false,
+  "requiresApi": false,
+  "no_code_execution": true,
+  "no_network": true,
+  "no_credentials": true,
+  "contentType": "document-only",
+  "hasExecutableCode": false
+}
